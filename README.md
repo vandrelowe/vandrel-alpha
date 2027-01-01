@@ -1,4 +1,4 @@
-# Vandrel Beta
+# Vandrel Alpha
 
 ![Vandrel — A living world in progress](assets/vandrel-alpha-cover.png)
 
@@ -6,14 +6,14 @@ Vandrel is a living-world simulation you can inhabit. Characters pursue their
 own needs and activities while the terrain, ecology, resources, equipment, and
 content-mod systems continue to evolve around them.
 
-The public beta is an early, honest build for prospective collaborators and
+The public alpha is an early, honest build for prospective collaborators and
 curious players. It includes the CavemanMod reference world and the in-game
 inspection tools used to evaluate characters, animation, equipment, terrain,
 and scene dressing. Expect unfinished behavior and visible defects.
 
-## Try the current beta
+## Try the current alpha
 
-**[Download Vandrel Beta 1 for Windows](https://github.com/vandrelowe/vandrel-alpha/releases/tag/v0.2.0-beta.1)**
+**[Download Vandrel Alpha 5 for Windows](https://github.com/vandrelowe/vandrel-alpha/releases/tag/v0.2.1-alpha.5)**
 
 1. Download the Windows ZIP and its optional SHA-256 checksum.
 2. Extract the entire ZIP to a normal folder.

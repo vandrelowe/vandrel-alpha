@@ -13,12 +13,15 @@ and scene dressing. Expect unfinished behavior and visible defects.
 
 ## Try the current alpha
 
-**[Download Vandrel Alpha 5 for Windows](https://github.com/vandrelowe/vandrel-alpha/releases/tag/v0.2.1-alpha.5)**
+**[Download Vandrel Alpha 6 for Windows](https://github.com/vandrelowe/vandrel-alpha/releases/tag/v0.2.1-alpha.6)**
 
 1. Download the Windows ZIP and its optional SHA-256 checksum.
 2. Extract the entire ZIP to a normal folder.
 3. Run `Vandrel.exe` from the extracted folder. Do not run it inside the ZIP.
 4. The keys you can use are shown on the screen as you play. Press **F1** for all of them.
+
+From Alpha 6 on, the game updates itself. If you have an older version, please
+download this one by hand once.
 
 The current direct-download build is unsigned. Windows may display an
 unrecognized-app warning while a smoother signed distribution path is being
